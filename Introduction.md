@@ -3,9 +3,8 @@
 ### **Key Features**
 
 - Choose from three unique character classes: Warrior, Mage, and Archer.
-- Procedurally generated dungeons with increasing difficulty.
+- Procedurally generated dungeons.
 - Dynamic combat system with flexible strategies and monster AI.
 - Upgradeable weapons and items with special effects.
-- Save and load your game progress at any time.
 
 ---
