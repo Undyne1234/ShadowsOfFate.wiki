@@ -1,7 +1,7 @@
 
 ![Banner](https://github.com/user-attachments/assets/6f2a56c6-d255-489e-9c96-4b58affd39e6)
 
-**Welcome **to the official Wiki for _Shadows of Fate_, a console-based RPG adventure game. This Wiki contains comprehensive information about the game mechanics, characters, dungeons, and more.
+**Welcome** to the official Wiki for **_Shadows of Fate_**, a console-based RPG adventure game. This Wiki contains comprehensive information about the game mechanics, characters, dungeons, and more.
 
 # Table of Contents
 
