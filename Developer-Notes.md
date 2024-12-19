@@ -1,0 +1,2 @@
+
+**Dungeon Chronicles: Shadows of Fate** was created to showcase modern software design patterns in an engaging RPG format. The game is designed to be scalable, making it an excellent foundation for future expansions and features. Enjoy your adventure!
